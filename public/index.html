@@ -1,0 +1,52 @@
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Home | Travel Planner</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+
+    <body>
+
+        <nav>
+            <a class="brand" href="/">✈ Travel Planner</a>
+            <a href="/">Home</a>
+            <a href="/saved.html">Saved</a>
+            <a href="/about.html">About</a>
+            <a href="/help.html">Help</a>
+        </nav>
+
+        <main>
+            <section class="hero">
+                <h1>Travel Planner</h1>
+                <p>Find your next destination and plan around the weather.</p>
+                <form id="searchForm">
+                    <input id="city" placeholder="Search for a city, e.g. Rome" aria-label="City name" required minlength="2">
+                    <button>Search</button>
+                </form>
+            </section>
+            <p id="searchStatus" role="status">
+            </p>
+            <div id="results" class="grid">
+            </div>
+            <h2>Saved destinations</h2>
+            <p id="savedStatus" role="status">
+            </p>
+            <div id="saved" class="grid">
+            </div>
+            <a href="/saved.html">View all saved destinations</a>
+        </main>
+
+        <footer>Travel Planner · INST377 · Weather by <a href="https://open-meteo.com/">Open-Meteo</a>
+        </footer>
+
+        <script src="/common.js">
+        </script>
+
+        <script src="/home.js">
+        </script>
+        
+    </body>
+
+</html>

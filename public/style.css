@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font: 16px/1.6 Arial,sans-serif;
+    background: #f4f8fc;
+    color: #18334e;
+}
+
+nav {
+    background: #fff;
+    border-bottom: 1px solid #dbe5ef;
+    padding: 18px max(5%,calc((100% - 1080px)/2));
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #244d75;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav .brand {
+    font-weight: bold;
+    font-size: 21px;
+    margin-right: auto;
+}
+
+main {
+    max-width: 1080px;
+    margin: auto;
+    padding: 28px 20px 60px;
+}
+
+.hero {
+    background: linear-gradient(140deg,#e0f2ff,#bcdaf8);
+    padding: 55px 24px;
+    text-align: center;
+    border-radius: 18px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+}
+
+button, .button {
+    background: #245ac4;
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 17px;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .button:hover {
+    background: #17449c;
+}
+
+input {
+    font: inherit;
+    padding: 12px;
+    border: 1px solid #9fb8d0;
+    border-radius: 7px;
+    width: min(100%,380px);
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dbe5ef;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.muted {
+    color: #526b82;
+}
+
+.forecast {
+    grid-template-columns: repeat(auto-fit,minmax(110px,1fr));
+    text-align: center;
+}
+
+.temperature {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.chart {
+    height: 280px;
+}
+
+#map {
+    height: 300px;
+    border-radius: 10px;
+}
+
+.status {
+    color: #8b3b20;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #526b82;
+}
+
+.secondary {
+    background: #e3edf8;
+    color: #18334e;
+}
+
+.secondary:hover {
+    background: #cbdff3;
+}
+
+a {
+    color: #245ac4;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: default;
+}

@@ -1,0 +1,74 @@
+<html>
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Destination | Travel Planner</title>
+        <link rel="stylesheet" href="/style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+
+    </head>
+
+    <body>
+
+        <nav>
+
+            <a class="brand" href="/">✈ Travel Planner</a>
+            <a href="/">Home</a>
+            <a href="/saved.html">Saved</a>
+            <a href="/about.html">About</a>
+            <a href="/help.html">Help</a>
+
+        </nav>
+
+        <main>
+
+            <a href="/">← Back to home</a>
+            <h1 id="cityName">Destination</h1>
+            <button id="save" disabled>Save destination</button>
+            <p id="saveStatus" role="status">
+            </p>
+            <p id="weatherStatus" role="status">
+            </p>
+            <section class="card" id="current">
+            </section>
+            <h2>Seven-day forecast</h2>
+
+            <div id="forecast" class="grid forecast">
+            </div>
+
+            <section class="card">
+                <h2>Temperature outlook</h2>
+                <div class="chart">
+                    <canvas id="weatherChart">
+                    </canvas>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Destination map</h2>
+                <div id="map">
+                </div>
+            </section>
+
+        </main>
+
+        <footer>Travel Planner · INST377 · Weather by <a href="https://open-meteo.com/">Open-Meteo</a>
+        </footer>
+
+        <script src="/common.js">
+        </script>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
+        </script>
+
+        <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js">
+        </script>
+
+        <script src="/destination.js">
+        </script>
+
+    </body>
+
+</html>
